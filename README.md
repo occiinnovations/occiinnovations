@@ -1,12 +1,7 @@
 # Caleb Brooks (@occiinnovations)
 
-I am a dual-enrollment student completing math and CS courses at **GSU**, alongside some CS coursework at **Georgia Tech**. My development work focuses on computer vision, URDF files, boilerplate templates, utility tools, and computational formulas. 
+Dual-enrollment student taking math and CS courses at **GSU** and **Georgia Tech**. I build robotics simulation tools, computer vision, and open-source developer utilities.
 
 ### Skills
-
-* **Languages:** Python, Rust, C++, C, Java
-* **Tools:** NumPy, YOLOv8, OpenCV, OBS Studio, Webots Simulator, MuJoCo
-* **Mathematics:** Calculus, Matrices, Algebra
-
-### Links
-* **LinkedIn:** [/in/caleb-brooks-717242375](https://linkedin.com)
+* **Languages:** Python, C++, Rust, Java
+* **Tools:** OpenCV, YOLOv8, NumPy, FastAPI, Webots, MuJoCo
